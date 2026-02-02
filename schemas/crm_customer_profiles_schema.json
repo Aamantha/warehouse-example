@@ -1,0 +1,44 @@
+{
+      "BigQuery Schema": [
+  {
+    "name": "customer_id",
+    "mode": "NULLABLE",
+    "type": "STRING"
+  },
+  {
+    "name": "first_name",
+    "mode": "NULLABLE",
+    "type": "STRING"
+  },
+  {
+    "name": "last_name",
+    "mode": "NULLABLE",
+    "type": "STRING"
+  },
+  {
+    "name": "email",
+    "mode": "NULLABLE",
+    "type": "STRING"
+  },
+  {
+    "name": "loyalty_status",
+    "mode": "NULLABLE",
+    "type": "STRING"
+  },
+  {
+    "name": "city",
+    "mode": "NULLABLE",
+    "type": "STRING"
+  },
+  {
+    "name": "country",
+    "mode": "NULLABLE",
+    "type": "STRING"
+  },
+  {
+    "name": "updated_at",
+    "mode": "NULLABLE",
+    "type": "STRING"
+  }
+]
+}

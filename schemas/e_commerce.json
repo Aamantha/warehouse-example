@@ -1,0 +1,40 @@
+{
+      "BigQuery Schema": [
+{
+    "name": "order_id",
+    "mode": "REQUIRED",
+    "type": "INTEGER",
+    "description": ""
+  },
+  {
+    "name": "customer_id",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": ""
+  },
+  {
+    "name": "store_id",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": ""
+  },
+  {
+    "name": "total_amount",
+    "mode": "NULLABLE",
+    "type": "FLOAT",
+    "description": ""
+  },
+  {
+    "name": "payment_type",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": ""
+  },
+  {
+    "name": "timestamp",
+    "mode": "NULLABLE",
+    "type": "STRING",
+    "description": ""
+  }
+]
+}
